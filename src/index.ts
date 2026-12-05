@@ -26,6 +26,7 @@ import type {
 } from 'semantic-release';
 
 export type { PackagistPluginConfig } from './plugin-config.js';
+export type { PackagistCredentials } from './plugin-config.js';
 
 /**
  * The options for the `composer` commands of a step.

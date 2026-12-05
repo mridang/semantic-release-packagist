@@ -19,7 +19,7 @@ export interface PackagistPluginConfig {
    * Your Packagist username.
    * Can be provided via the PACKAGIST_USERNAME environment variable.
    */
-  readonly username?: string;
+  readonly username: string;
 
   /**
    * Your Packagist API Token.

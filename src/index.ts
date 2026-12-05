@@ -204,7 +204,7 @@ export async function prepare(
  * @example
  * await publish(pluginConfig, publishContext);
  */
-export async function publish(
+async function publish(
   pluginConfig: PackagistPluginConfig,
   context: PublishContext,
 ): Promise<void> {

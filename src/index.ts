@@ -98,7 +98,7 @@ async function parseComposerJson(path: string): Promise<JsonValue> {
 }
 
 /**
- * Verifies the conditions for the plugin to run. This includes checking for
+ * Checks the conditions for the plugin to run. This includes checking for
  * `composer.json` and running `composer validate`, and ensuring Packagist
  * credentials and the repository URL are available.
  * @param pluginConfig - The plugin configuration.

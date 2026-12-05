@@ -112,6 +112,7 @@ async function parseComposerJson(path: string): Promise<JsonValue> {
 export async function verifyConditions(
   pluginConfig: PackagistPluginConfig,
   context: VerifyConditionsContext,
+  retries: number,
 ): Promise<void> {
   const { logger, options } = context;
   const cwd = cwdOf(context);

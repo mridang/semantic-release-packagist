@@ -26,6 +26,7 @@ export interface PackagistPluginConfig {
    * Can be provided via the PACKAGIST_TOKEN environment variable.
    */
   readonly apiToken?: string;
+  readonly timeoutMs?: number;
 
   /**
    * Optional. A custom function to validate composer.json.

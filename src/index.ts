@@ -150,6 +150,7 @@ export async function verifyConditions(
 export async function prepare(
   pluginConfig: PackagistPluginConfig,
   context: PrepareContext,
+  options?: { readonly dryRun?: boolean },
 ): Promise<void> {
   const {
     nextRelease: { version },

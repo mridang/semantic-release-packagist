@@ -207,7 +207,7 @@ export async function prepare(
 async function publish(
   pluginConfig: PackagistPluginConfig,
   context: PublishContext,
-): Promise<void> {
+): Promise<boolean> {
   const { logger, options } = context;
 
   try {

@@ -25,7 +25,7 @@ export interface PackagistPluginConfig {
    * Your Packagist API Token.
    * Can be provided via the PACKAGIST_TOKEN environment variable.
    */
-  readonly apiToken?: string;
+  readonly apiToken?: string | number;
   readonly timeoutMs?: number;
 
   /**

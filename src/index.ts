@@ -110,7 +110,7 @@ async function parseComposerJson(path: string): Promise<JsonValue> {
  * await verifyConditions(pluginConfig, context);
  */
 export async function verifyConditions(
-  pluginConfig: PackagistPluginConfig,
+  config: PackagistPluginConfig,
   context: VerifyConditionsContext,
   retries: number,
 ): Promise<void> {

@@ -1,6 +1,9 @@
 name: Dependency Insight
 
-on: pull_request
+on:
+  push:
+    branches: [master]
+  pull_request:
 
 defaults:
   run:

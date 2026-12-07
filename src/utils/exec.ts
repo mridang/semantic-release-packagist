@@ -114,7 +114,7 @@ export class ExecError extends Error {
  * @returns The standard output as a string.
  * @throws ExecError when the program cannot be started, fails or times out;
  * its message and output have credentials redacted.
- * @rejects ExecError when the program cannot be started, fails or times out;
+ * @throws ExecError when the program cannot be started, fails or times out;
  * its message and output have credentials redacted.
  * @example
  * const version = await run('git', ['--version'], { cwd: process.cwd() });

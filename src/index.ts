@@ -25,7 +25,16 @@ import type {
   VerifyConditionsContext,
 } from 'semantic-release';
 
-export type { PackagistPluginConfig } from './plugin-config.js';
+export type { PackagistPluginConfig, StepLogger } from './plugin-config.js';
+export type {
+  AddChannelContext,
+  AnalyzeCommitsContext,
+  BaseContext,
+  PrepareContext,
+  PublishContext,
+  VerifyConditionsContext,
+  VerifyReleaseContext,
+} from 'semantic-release';
 
 /**
  * The options for the `composer` commands of a step.
@@ -80,7 +89,7 @@ type JsonValue =
  * @param path - The file.
  * @returns The parsed JSON, which is not necessarily an object.
  * @throws SemanticReleaseError when the file is not valid JSON.
- * @rejects SemanticReleaseError when the file is not valid JSON.
+ * @throws SemanticReleaseError when the file is not valid JSON.
  * @example
  * const data = await parseComposerJson('/project/composer.json');
  */
@@ -104,7 +113,7 @@ async function parseComposerJson(path: string): Promise<JsonValue> {
  * @param pluginConfig - The plugin configuration.
  * @param context - The semantic-release context.
  * @throws SemanticReleaseError when `composer.json` is missing or invalid, or when required configuration is missing.
- * @rejects SemanticReleaseError when `composer.json` is missing or invalid, or when required configuration is missing.
+ * @throws SemanticReleaseError when `composer.json` is missing or invalid, or when required configuration is missing.
  * @example
  * await verifyConditions(pluginConfig, context);
  */
@@ -142,7 +151,7 @@ export async function verifyConditions(
  * @param pluginConfig - The plugin configuration.
  * @param context - The semantic-release context.
  * @throws SemanticReleaseError when composer.json is not found or when the lock file update fails.
- * @rejects SemanticReleaseError when composer.json is not found or when the lock file update fails.
+ * @throws SemanticReleaseError when composer.json is not found or when the lock file update fails.
  * @example
  * await prepare(pluginConfig, { ...context, nextRelease: { version: '1.2.3' } });
  */
@@ -197,7 +206,7 @@ export async function prepare(
  * @param pluginConfig - The plugin configuration.
  * @param context - The semantic-release context.
  * @throws SemanticReleaseError when the API call to Packagist fails.
- * @rejects SemanticReleaseError when the API call to Packagist fails.
+ * @throws SemanticReleaseError when the API call to Packagist fails.
  * @example
  * await publish(pluginConfig, publishContext);
  */

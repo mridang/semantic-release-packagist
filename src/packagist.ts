@@ -436,7 +436,7 @@ export interface RequestOptions {
  * @returns The status and decoded body.
  * @throws When the network call fails after the allowed attempts. The message
  * names the host and never contains the URL, headers or body.
- * @rejects When the network call fails after the allowed attempts. The message
+ * @throws When the network call fails after the allowed attempts. The message
  * names the host and never contains the URL, headers or body.
  * @example
  * const result = await request('https://packagist.org/api/', { method: 'GET' });
@@ -679,7 +679,7 @@ export class PackagistClient {
    * retries.
    * @throws When the network fails after the retries. The error names the host
    * and never contains the API token.
-   * @rejects SemanticReleaseError when Packagist rejects the credentials, does
+   * @throws SemanticReleaseError when Packagist rejects the credentials, does
    * not know the package, redirects the request, or keeps failing after the
    * retries.
    * @example

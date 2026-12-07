@@ -1,0 +1,6 @@
+{
+  "entryPoints": ["src/index.ts"],
+  "out": "build/docs",
+  "intentionallyNotExported": ["\"signale\".Signale"],
+  "treatWarningsAsErrors": true
+}

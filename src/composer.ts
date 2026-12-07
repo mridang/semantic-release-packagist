@@ -101,7 +101,7 @@ async function composer(
  * @throws SemanticReleaseError `EINVALIDCOMPOSERJSON` if the check fails,
  * with what the command printed; `ECOMPOSERNOTFOUND` if the default command
  * could not be started because `composer` is not installed.
- * @rejects SemanticReleaseError `EINVALIDCOMPOSERJSON` if the check fails,
+ * @throws SemanticReleaseError `EINVALIDCOMPOSERJSON` if the check fails,
  * with what the command printed; `ECOMPOSERNOTFOUND` if the default command
  * could not be started because `composer` is not installed.
  * @example
@@ -138,7 +138,7 @@ export async function validate(options: ComposerOptions): Promise<void> {
  * @throws SemanticReleaseError `ELOCKUPDATEFAILED` if the update fails,
  * with what the command printed; `ECOMPOSERNOTFOUND` if the default command
  * could not be started because `composer` is not installed.
- * @rejects SemanticReleaseError `ELOCKUPDATEFAILED` if the update fails,
+ * @throws SemanticReleaseError `ELOCKUPDATEFAILED` if the update fails,
  * with what the command printed; `ECOMPOSERNOTFOUND` if the default command
  * could not be started because `composer` is not installed.
  * @example

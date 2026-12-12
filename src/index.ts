@@ -155,7 +155,7 @@ export async function verifyConditions(
  * @example
  * await prepare(pluginConfig, { ...context, nextRelease: { version: '1.2.3' } });
  */
-export async function prepare(
+export async function prepareRelease(
   pluginConfig: PackagistPluginConfig,
   context: PrepareContext,
 ): Promise<void> {
@@ -244,4 +244,4 @@ export async function publish(
   }
 }
 
-export default { verifyConditions, prepare, publish } as const;
+export default { verifyConditions, prepare: prepareRelease, publish } as const;
